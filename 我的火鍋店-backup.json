@@ -1,0 +1,85 @@
+{
+  "name": "我的火鍋店",
+  "type": "火鍋店",
+  "area": "",
+  "feature": "招牌湯底",
+  "cost": [
+    {
+      "date": "2026-12-01",
+      "name": "高麗菜",
+      "price": 50,
+      "qty": 5
+    },
+    {
+      "date": "2026-12-10",
+      "name": "高麗菜",
+      "price": 59,
+      "qty": 5
+    },
+    {
+      "date": "2026-12-10",
+      "name": "豆腐",
+      "price": 40,
+      "qty": 3
+    }
+  ],
+  "sales": [
+    {
+      "date": "2026-12-07",
+      "guests": 30,
+      "revenue": 12000
+    },
+    {
+      "date": "2026-12-08",
+      "guests": 18,
+      "revenue": 7200
+    },
+    {
+      "date": "2026-12-09",
+      "guests": 35,
+      "revenue": 14000
+    },
+    {
+      "date": "2026-12-10",
+      "guests": 28,
+      "revenue": 11200
+    },
+    {
+      "date": "2026-12-11",
+      "guests": 42,
+      "revenue": 16800
+    }
+  ],
+  "reviews": [
+    "湯底很香，食材新鮮",
+    "服務親切",
+    "等待時間太久"
+  ],
+  "market": [
+    "附近同業推出平日雙人優惠"
+  ],
+  "campaigns": [
+    {
+      "platform": "Instagram",
+      "code": "IGPOT",
+      "click": 120,
+      "used": 8,
+      "date": "2026-12-10",
+      "activity": "平日暖鍋日"
+    },
+    {
+      "platform": "LINE 官方帳號",
+      "code": "LINEPOT",
+      "click": 80,
+      "used": 12,
+      "date": "2026-12-11",
+      "activity": "會員優惠"
+    }
+  ],
+  "platforms": [
+    "Instagram",
+    "Facebook",
+    "LINE 官方帳號"
+  ],
+  "drafts": []
+}
